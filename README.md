@@ -150,6 +150,7 @@
 
 - **[1Password](https://1password.com/)**，土耳其区的年付，多端使用都很舒服，后悔没早点迁移过来了
 - **[GPG Keychain](https://gpgtools.org/)**，macOS GPG 加密工具客户端，主要用来为 Git 提交进行签名
+- **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 - ~~**[ElPass](https://elpass.app/)**，密码管理工具，界面很喜欢，OTP 以及 Server 管理功能很惊艳，现在所有帐号、密码、证件和银行卡都在这里管理了，用 iCloud 和 Dropbox 进行同步和备份~~，经历了痛苦的迁移过程改到 1Password 了
 - ~~**[Cryptomator](https://cryptomator.org/)**，文件目录加密工具，用于加密备份证件等隐私数据，配合网盘使用~~，改用 1Password 后不怎么用了
 - ~~**[DAMA](https://apps.apple.com/us/app/dama-auto-redact-privacy/id1534690075)**，图片隐私打码工具，通过 TestFlight 尝鲜了测试版~~，后面好像不更新了
